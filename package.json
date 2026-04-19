@@ -1,0 +1,19 @@
+{
+  "name": "husnainali-supply-chain-dapp",
+  "version": "1.0.0",
+  "description": "Supply Chain Management DApp on Polygon - by Husnain Ali",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:mumbai": "npx hardhat run scripts/deploy.js --network mumbai",
+    "deploy:amoy": "npx hardhat run scripts/deploy.js --network amoy",
+    "node": "npx hardhat node",
+    "verify": "npx hardhat verify --network amoy"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  }
+}
